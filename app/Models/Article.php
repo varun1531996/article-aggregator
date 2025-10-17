@@ -1,0 +1,20 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class Article extends Model
+{
+     protected $fillable = [
+        'author',
+        'title',
+        'content',
+        'urlToImage',
+        'description',
+        'url',
+        'source',
+        'publishedAt',
+        'category'
+    ];
+}
